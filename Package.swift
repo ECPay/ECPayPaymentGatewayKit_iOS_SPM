@@ -27,8 +27,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ECPayPaymentGatewayKit",
-            url: "https://github.com/ECPay/ECPayPaymentGatewayKit_iOS_SPM/releases/download/1.11.1/ECPayPaymentGatewayKit.zip",
-            checksum: "34a8ca5a8264785739fa79bc06db487a763ac97af2b5b470eea3b561b85694ef"
+            url: "https://github.com/ECPay/ECPayPaymentGatewayKit_iOS_SPM/releases/download/1.12.0/ECPayPaymentGatewayKit.zip",
+            checksum: "e0ae9a576a45b5cdce69246b05d62fedfa722ac279031951bc747626b1e688d9"
         )
         // 原本的 wrapper target:
         // ,
